@@ -1,0 +1,9 @@
+Video URL:
+https://bricksmister6.github.io/player/?list=https://raw.githubusercontent.com/bricksmister6/581d7d0baeae054c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://bricksmister6.github.io/player/?list=https://raw.githubusercontent.com/bricksmister6/581d7d0baeae054c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/b87b8881d769674852879907284ee1e1.ass
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/d28816102626595ff4ffeaa1a394c4ba.ass
